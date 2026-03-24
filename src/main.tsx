@@ -5,6 +5,7 @@ import ExtraToolsApp from './ExtraToolsApp.tsx';
 import EdynixAIChat from './EdynixAIChat.tsx';
 import './index.css';
 import { AuthProvider } from './AuthContext.tsx';
+import { Analytics } from '@vercel/analytics/react';
 
 const rootElement = document.getElementById('root');
 if (rootElement) {
@@ -12,6 +13,7 @@ if (rootElement) {
     <StrictMode>
       <AuthProvider>
         <App />
+        <Analytics />
       </AuthProvider>
     </StrictMode>,
   );
@@ -23,6 +25,7 @@ if (extraToolsRootElement) {
     <StrictMode>
       <AuthProvider>
         <ExtraToolsApp />
+        <Analytics />
       </AuthProvider>
     </StrictMode>,
   );
